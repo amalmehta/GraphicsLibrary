@@ -3,3 +3,8 @@ web/engine.js
 web/engine.wasm
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/GraphicsLibrary.md
+/Shortcuts.md
