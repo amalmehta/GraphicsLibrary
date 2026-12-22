@@ -3,7 +3,6 @@
 ```
 GraphicsLibrary/
 ├── README.md                    Front page: what it is, screenshots, links
-├── GraphicsLibrary.md           Project spec, decisions and changelog
 ├── CMakeLists.txt               Native (tests) and Emscripten (engine) builds
 ├── scripts/build.sh             Run tests, then build the WebAssembly into web/
 ├── .github/workflows/pages.yml  CI: test, build, deploy to GitHub Pages
